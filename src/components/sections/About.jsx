@@ -60,7 +60,7 @@ const About = () => {
               {/* Main Photo */}
               <div className="relative z-10 w-full aspect-[4/5] bg-gradient-to-br from-primary via-secondary to-accent rounded-2xl shadow-2xl overflow-hidden flex items-center justify-center">
                 <img 
-                  src="https://res.cloudinary.com/dpcgk2sev/image/upload/v1768091344/Gemini_Generated_Image_brdqrtbrdqrtbrdq_fn49sg.png" 
+                  src="https://images.unsplash.com/photo-1668906205692-32537b1ebadc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmxhY2slMjBwcm9mZXNpb25hbCUyMGxhZHl8ZW58MHx8MHx8fDA%3D" 
                   alt="Bekky Adebayo - LinkedIn Growth Strategist"
                   className="w-full h-full object-cover"
                 />

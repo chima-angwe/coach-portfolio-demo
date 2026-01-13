@@ -1,23 +1,26 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import Button from '../ui/Button';
-import { fadeInUp, fadeIn } from '../../utils/animationVariants';
-import { SITE_INFO, CTA_LINKS } from '../../utils/constants';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import TwitterIcon from '@mui/icons-material/Twitter';
-import InstagramIcon from '@mui/icons-material/Instagram';
+import React from "react";
+import { motion } from "framer-motion";
+import Button from "../ui/Button";
+import { fadeInUp, fadeIn } from "../../utils/animationVariants";
+import { SITE_INFO, CTA_LINKS } from "../../utils/constants";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import TwitterIcon from "@mui/icons-material/Twitter";
+import InstagramIcon from "@mui/icons-material/Instagram";
 
 const Hero = () => {
   const scrollToSection = (e, href) => {
     e.preventDefault();
     const element = document.querySelector(href);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      element.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   return (
-    <section id="hero" className="min-h-screen flex items-center pt-20 bg-gradient-to-br from-light via-white to-secondary/10 relative overflow-hidden">
+    <section
+      id="hero"
+      className="min-h-screen flex items-center pt-20 bg-gradient-to-br from-light via-white to-secondary/10 relative overflow-hidden"
+    >
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Left Column - Content */}
@@ -42,7 +45,7 @@ const Hero = () => {
               transition={{ delay: 0.4 }}
               className="text-5xl md:text-6xl lg:text-7xl font-bold text-dark leading-tight"
             >
-              Turn Your LinkedIn Profile Into a{' '}
+              Turn Your LinkedIn Profile Into a{" "}
               <span className="text-primary">Client-Generating</span> Machine
             </motion.h1>
 
@@ -52,7 +55,8 @@ const Hero = () => {
               transition={{ delay: 0.6 }}
               className="text-xl md:text-2xl text-gray-700 leading-relaxed"
             >
-              I help coaches and consultants build authority, attract premium clients, and scale their income through strategic LinkedIn growth.
+              I help coaches and consultants build authority, attract premium
+              clients, and scale their income through strategic LinkedIn growth.
             </motion.p>
 
             {/* Trust Badges */}
@@ -75,18 +79,18 @@ const Hero = () => {
               transition={{ delay: 0.8 }}
               className="flex flex-col sm:flex-row gap-4 pt-4"
             >
-              <Button 
-                variant="primary" 
-                size="lg" 
+              <Button
+                variant="primary"
+                size="lg"
                 icon={true}
                 href={CTA_LINKS.bookCall}
               >
                 Book Your Free Strategy Call
               </Button>
-              <Button 
-                variant="secondary" 
+              <Button
+                variant="secondary"
                 size="lg"
-                onClick={(e) => scrollToSection(e, '#case-studies')}
+                onClick={(e) => scrollToSection(e, "#case-studies")}
               >
                 See Client Results
               </Button>
@@ -139,11 +143,19 @@ const Hero = () => {
               transition={{ delay: 1.1 }}
               className="pt-8 border-t border-gray-200"
             >
-              <p className="text-sm text-gray-600 mb-3 font-semibold">AS FEATURED ON</p>
+              <p className="text-sm text-gray-600 mb-3 font-semibold">
+                AS FEATURED ON
+              </p>
               <div className="flex flex-wrap items-center gap-6 opacity-70">
-                <span className="text-lg font-semibold text-dark">TechCabal</span>
-                <span className="text-lg font-semibold text-dark">The Guardian</span>
-                <span className="text-lg font-semibold text-dark">LinkedIn Local</span>
+                <span className="text-lg font-semibold text-dark">
+                  TechCabal
+                </span>
+                <span className="text-lg font-semibold text-dark">
+                  The Guardian
+                </span>
+                <span className="text-lg font-semibold text-dark">
+                  LinkedIn Local
+                </span>
               </div>
             </motion.div>
           </motion.div>
@@ -166,7 +178,7 @@ const Hero = () => {
                 transition={{
                   duration: 4,
                   repeat: Infinity,
-                  ease: "easeInOut"
+                  ease: "easeInOut",
                 }}
               />
               <motion.div
@@ -179,14 +191,14 @@ const Hero = () => {
                   duration: 5,
                   repeat: Infinity,
                   ease: "easeInOut",
-                  delay: 1
+                  delay: 1,
                 }}
               />
-              
+
               {/* Photo */}
               <div className="relative z-10 w-full aspect-square max-w-lg rounded-2xl shadow-2xl overflow-hidden bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-                <img 
-                  src="https://res.cloudinary.com/dpcgk2sev/image/upload/v1768091344/Gemini_Generated_Image_brdqrtbrdqrtbrdq_fn49sg.png" 
+                <img
+                  src="https://images.unsplash.com/photo-1668906205692-32537b1ebadc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmxhY2slMjBwcm9mZXNpb25hbCUyMGxhZHl8ZW58MHx8MHx8fDA%3D"
                   alt="Bekky Adebayo - LinkedIn Coach"
                   className="w-full h-full object-cover"
                 />
@@ -205,7 +217,9 @@ const Hero = () => {
                     15K
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-dark">LinkedIn Followers</p>
+                    <p className="text-sm font-semibold text-dark">
+                      LinkedIn Followers
+                    </p>
                     <p className="text-xs text-gray-500">& Growing Daily</p>
                   </div>
                 </div>
@@ -237,4 +251,4 @@ const Hero = () => {
   );
 };
 
-export default Hero;  
+export default Hero;

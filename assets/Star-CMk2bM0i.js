@@ -1,0 +1,1 @@
+import{g as t,j as o}from"./index-BOKlVYuh.js";const a=t(o.jsx("path",{d:"M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"})),h=t(o.jsx("path",{d:"M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"}));export{a as F,h as S};

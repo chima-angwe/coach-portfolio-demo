@@ -1,0 +1,1 @@
+import{j as e,m as i}from"./index-BOKlVYuh.js";const l=({children:o,className:s="",hoverable:t=!0,...r})=>{const a="bg-light rounded-xl shadow-md p-6",n=t?"hover:shadow-xl hover:-translate-y-2":"";return e.jsx(i.div,{className:`${a} ${n} transition-all duration-300 ${s}`,whileHover:t?{y:-8,transition:{duration:.3}}:{},...r,children:o})};export{l as C};

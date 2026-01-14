@@ -198,7 +198,7 @@ const Hero = () => {
               {/* Photo */}
               <div className="relative z-10 w-full aspect-square max-w-lg rounded-2xl shadow-2xl overflow-hidden bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
                 <img
-                  src="https://images.unsplash.com/photo-1668906205692-32537b1ebadc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmxhY2slMjBwcm9mZXNpb25hbCUyMGxhZHl8ZW58MHx8MHx8fDA%3D"
+                  src="https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmxhY2slMjB3b21hbiUyMHByb2Zlc3Npb25hbHxlbnwwfHwwfHx8MA%3D%3D"
                   alt="Bekky Adebayo - LinkedIn Coach"
                   className="w-full h-full object-cover"
                 />

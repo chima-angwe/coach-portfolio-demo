@@ -4,7 +4,7 @@ export const caseStudies = [
     clientName: "Anonymous Wellness Coach",
     industry: "Health & Wellness",
     image:
-      "https://res.cloudinary.com/dpcgk2sev/image/upload/v1768302300/ibrahima-toure-2aCPuRxSS60-unsplash_htxfbq.jpg",
+      "https://plus.unsplash.com/premium_photo-1661589836910-b3b0bf644bd5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmxhY2slMjB3b21hbiUyMHByb2Zlc3Npb25hbHxlbnwwfHwwfHx8MA%3D%3D",
 
     challenge: {
       title: "The Problem",
@@ -51,7 +51,7 @@ export const caseStudies = [
     clientName: "B2B SaaS Founder",
     industry: "Technology",
     image:
-      "https://res.cloudinary.com/dpcgk2sev/image/upload/v1768302300/ibrahima-toure-2aCPuRxSS60-unsplash_htxfbq.jpg",
+      "https://plus.unsplash.com/premium_photo-1661589836910-b3b0bf644bd5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmxhY2slMjB3b21hbiUyMHByb2Zlc3Npb25hbHxlbnwwfHwwfHx8MA%3D%3D",
 
     challenge: {
       title: "The Problem",
